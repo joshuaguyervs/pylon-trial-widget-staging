@@ -1,0 +1,7 @@
+{
+  "name": "pylon-trial-widget-staging",
+  "private": true,
+  "scripts": {
+    "start": "npx --yes serve -s . -l $PORT"
+  }
+}
